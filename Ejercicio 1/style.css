@@ -1,0 +1,66 @@
+.box-1 {
+  margin: 4rem;
+}
+
+.label-number {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 2rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+.input {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 2rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #345fe1cb;
+  border: 1px solid #131212;
+  border-radius: 2rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+.result {
+  margin: 4rem;
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #345fe1cb;
+  border: 1px solid #131212;
+  border-radius: 2rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+.result-ok {
+  margin: 4rem;
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #38db14cb;
+  border: 1px solid #131212;
+  border-radius: 2rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+.result-invalid{
+    margin: 4rem;
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #ef0f0fcb;
+  border: 1px solid #131212;
+  border-radius: 2rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
